@@ -9,6 +9,7 @@ release.properties
 # TestNG & Reports
 test-output/
 *.log
+tomcat.*/
 
 # IDE
 .idea/
